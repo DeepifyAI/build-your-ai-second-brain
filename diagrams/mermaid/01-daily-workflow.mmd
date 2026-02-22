@@ -1,0 +1,29 @@
+graph TD
+    Start([Wake Up ☀️]) --> Coffee[Grab coffee ☕]
+    Coffee --> Open[Open Claude]
+    Open --> Paste[Paste yesterday's notes]
+    Paste --> Prompt[Use morning briefing prompt]
+    Prompt --> Read[Read 3 priorities<br/>150 words, 2 minutes]
+    Read --> Act[Start with Priority #1]
+    
+    Act -.-> Throughout[Throughout the day:<br/>Capture thoughts as they come]
+    Throughout -.-> DropBox[Drop in Claude Project<br/>5 seconds per thought]
+    DropBox -.-> NoSort[Don't sort yet<br/>Just capture]
+    
+    NoSort -.-> Evening([End of day])
+    
+    style Start fill:#e1f5e1
+    style Coffee fill:#fff4e1
+    style Read fill:#e1f0ff
+    style Act fill:#ffe1e1
+    style Throughout fill:#f0e1ff
+    style DropBox fill:#fff4e1
+    style Evening fill:#e1f5e1
+    
+    classDef actionBox fill:#ffe1e1,stroke:#ff6b6b,stroke-width:2px
+    classDef thinkBox fill:#e1f0ff,stroke:#4dabf7,stroke-width:2px
+    classDef captureBox fill:#fff4e1,stroke:#ffd43b,stroke-width:2px
+    
+    class Act actionBox
+    class Read thinkBox
+    class DropBox,Throughout captureBox

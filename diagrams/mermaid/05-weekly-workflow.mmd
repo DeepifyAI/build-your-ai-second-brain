@@ -1,0 +1,35 @@
+graph TD
+    Start([Sunday Evening]) --> Gather[Gather this week's notes<br/>from filing cabinet]
+    Gather --> Open[Open Claude]
+    Open --> Paste[Paste all entries<br/>from the week]
+    Paste --> Prompt[Use weekly review prompt]
+    
+    Prompt --> AI{AI analyzes<br/>the week}
+    
+    AI --> Summary[📊 What happened<br/>this week<br/>3 sentences]
+    AI --> Stuck[⚠️ What's stuck<br/>or needs attention<br/>bullet points]
+    AI --> Focus[🎯 Top 3 focus areas<br/>for next week]
+    AI --> Pattern[💡 One pattern<br/>AI noticed]
+    
+    Summary --> Read[Read the summary<br/>under 250 words,<br/>10 minutes total]
+    Stuck --> Read
+    Focus --> Read
+    Pattern --> Read
+    
+    Read --> Decide{Any stuck items<br/>to address?}
+    
+    Decide -->|Yes| Action[Add to next week's<br/>task list]
+    Decide -->|No| Done([Week reviewed!<br/>Start fresh Monday])
+    
+    Action --> Done
+    
+    Done -.-> NextWeek[Monday morning:<br/>Fresh start with<br/>clear focus areas]
+    
+    style Start fill:#e1f5e1,stroke:#51cf66,stroke-width:3px
+    style Summary fill:#e1f0ff,stroke:#4dabf7,stroke-width:2px
+    style Stuck fill:#ffe1e1,stroke:#ff6b6b,stroke-width:2px
+    style Focus fill:#fff4e1,stroke:#ffd43b,stroke-width:2px
+    style Pattern fill:#f0e1ff,stroke:#9775fa,stroke-width:2px
+    style Read fill:#e1f5e1,stroke:#51cf66,stroke-width:2px
+    style Done fill:#e1f5e1,stroke:#51cf66,stroke-width:3px
+    style NextWeek fill:#d0ebff,stroke:#1c7ed6,stroke-width:2px

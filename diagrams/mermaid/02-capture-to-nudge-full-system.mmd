@@ -1,0 +1,46 @@
+graph TB
+    subgraph "YOU (5 seconds)"
+        Brain[💭 Thought appears] --> Capture[Type it in Drop Box]
+    end
+    
+    subgraph "AI DOES THE WORK"
+        Capture --> Sort{AI Sorter<br/>reads & classifies}
+        Sort -->|High confidence| People[📝 People]
+        Sort -->|High confidence| Projects[📊 Projects]
+        Sort -->|High confidence| Ideas[💡 Ideas]
+        Sort -->|High confidence| Tasks[✅ Tasks]
+        Sort -->|Low confidence| Ask[❓ Ask for clarification]
+        
+        Ask --> You2[You clarify]
+        You2 --> Sort
+        
+        People --> Form1[Fill template]
+        Projects --> Form2[Fill template]
+        Ideas --> Form3[Fill template]
+        Tasks --> Form4[Fill template]
+        
+        Form1 --> File[🗄️ File in cabinet]
+        Form2 --> File
+        Form3 --> File
+        Form4 --> File
+        
+        File --> Receipt[📋 Log what was done]
+    end
+    
+    subgraph "AI NUDGES YOU"
+        Receipt -.->|Next morning| Brief[☀️ Morning briefing<br/>3 priorities, 2 min]
+        Receipt -.->|Every Sunday| Review[📆 Weekly review<br/>What happened, what's stuck]
+    end
+    
+    Brief --> YouAct[You read & take action]
+    Review --> YouAct
+    YouAct -.-> Brain
+    
+    style Brain fill:#e1f5e1,stroke:#51cf66,stroke-width:3px
+    style Capture fill:#fff4e1,stroke:#ffd43b,stroke-width:2px
+    style Sort fill:#e1f0ff,stroke:#4dabf7,stroke-width:2px
+    style File fill:#f0e1ff,stroke:#9775fa,stroke-width:2px
+    style Brief fill:#ffe1e1,stroke:#ff6b6b,stroke-width:3px
+    style Review fill:#ffe1e1,stroke:#ff6b6b,stroke-width:3px
+    style YouAct fill:#e1f5e1,stroke:#51cf66,stroke-width:3px
+    style Ask fill:#fff3bf,stroke:#fab005,stroke-width:2px

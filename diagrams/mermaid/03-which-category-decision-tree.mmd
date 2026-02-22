@@ -1,0 +1,31 @@
+graph TD
+    Start{What did I capture?} 
+    
+    Start -->|A person's name<br/>or someone I interacted with| Person{Is there a follow-up?}
+    Person -->|Yes| PeopleYes[📝 PEOPLE<br/>Track relationship,<br/>what to do next]
+    Person -->|No,<br/>just noting<br/>the interaction| PeopleNo[📝 PEOPLE<br/>Log the context<br/>for later]
+    
+    Start -->|Something<br/>I need to do| Action{One step<br/>or many?}
+    Action -->|One step,<br/>just do it| Task[✅ TASK<br/>Single action]
+    Action -->|Multiple steps,<br/>has a goal| Project[📊 PROJECT<br/>Has phases,<br/>takes time]
+    
+    Start -->|Something to<br/>think about| Think{Am I committed<br/>to doing this?}
+    Think -->|Not yet,<br/>just interesting| Idea[💡 IDEA<br/>Might do it someday,<br/>or might not]
+    Think -->|Yes, I'm doing this| Project2[📊 PROJECT<br/>Committed work]
+    
+    Start -->|Information<br/>or a note| Info{For me<br/>or for someone?}
+    Info -->|For someone| PersonInfo[📝 PEOPLE<br/>File under their name]
+    Info -->|For me,<br/>reference| Idea2[💡 IDEA<br/>Knowledge to keep]
+    Info -->|Triggers<br/>an action| Task2[✅ TASK<br/>Something to do]
+    
+    style Task fill:#c3fae8,stroke:#0ca678,stroke-width:3px
+    style Project fill:#d0ebff,stroke:#1c7ed6,stroke-width:3px
+    style Project2 fill:#d0ebff,stroke:#1c7ed6,stroke-width:3px
+    style Idea fill:#ffec99,stroke:#f59f00,stroke-width:3px
+    style Idea2 fill:#ffec99,stroke:#f59f00,stroke-width:3px
+    style PeopleYes fill:#ffe3e3,stroke:#e03131,stroke-width:3px
+    style PeopleNo fill:#ffe3e3,stroke:#e03131,stroke-width:3px
+    style PersonInfo fill:#ffe3e3,stroke:#e03131,stroke-width:3px
+    style Task2 fill:#c3fae8,stroke:#0ca678,stroke-width:3px
+    
+    style Start fill:#f8f9fa,stroke:#868e96,stroke-width:3px
