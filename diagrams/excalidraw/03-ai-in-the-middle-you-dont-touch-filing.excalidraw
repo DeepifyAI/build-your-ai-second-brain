@@ -1,0 +1,258 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "type": "rectangle",
+      "x": 100,
+      "y": 100,
+      "width": 200,
+      "height": 400,
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 2,
+      "backgroundColor": "#d0f4de",
+      "strokeColor": "#52b788",
+      "id": "you-zone"
+    },
+    {
+      "type": "text",
+      "x": 140,
+      "y": 120,
+      "fontSize": 28,
+      "fontFamily": 3,
+      "text": "YOU",
+      "textAlign": "center",
+      "id": "you-header"
+    },
+    {
+      "type": "text",
+      "x": 120,
+      "y": 180,
+      "fontSize": 18,
+      "fontFamily": 2,
+      "text": "✅ Think\n✅ Capture thoughts\n✅ Read briefings\n✅ Take action",
+      "textAlign": "left",
+      "id": "you-tasks"
+    },
+    {
+      "type": "text",
+      "x": 120,
+      "y": 340,
+      "fontSize": 16,
+      "fontFamily": 2,
+      "text": "❌ Don't sort\n❌ Don't organize\n❌ Don't file\n❌ Don't categorize",
+      "textAlign": "left",
+      "strokeColor": "#e63946",
+      "id": "you-donts"
+    },
+    {
+      "type": "rectangle",
+      "x": 350,
+      "y": 100,
+      "width": 200,
+      "height": 400,
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 2,
+      "backgroundColor": "#cfe2ff",
+      "strokeColor": "#0d6efd",
+      "id": "ai-zone"
+    },
+    {
+      "type": "text",
+      "x": 410,
+      "y": 120,
+      "fontSize": 28,
+      "fontFamily": 3,
+      "text": "AI",
+      "textAlign": "center",
+      "id": "ai-header"
+    },
+    {
+      "type": "text",
+      "x": 370,
+      "y": 180,
+      "fontSize": 18,
+      "fontFamily": 2,
+      "text": "✅ Read notes\n✅ Classify\n✅ Fill templates\n✅ File entries\n✅ Log actions\n✅ Generate briefings",
+      "textAlign": "left",
+      "id": "ai-tasks"
+    },
+    {
+      "type": "text",
+      "x": 370,
+      "y": 390,
+      "fontSize": 16,
+      "fontFamily": 2,
+      "text": "❌ Doesn't think\n❌ Doesn't decide\n   priorities",
+      "textAlign": "left",
+      "strokeColor": "#e63946",
+      "id": "ai-limits"
+    },
+    {
+      "type": "rectangle",
+      "x": 600,
+      "y": 100,
+      "width": 200,
+      "height": 400,
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 2,
+      "backgroundColor": "#f8f9fa",
+      "strokeColor": "#868e96",
+      "id": "filing-zone"
+    },
+    {
+      "type": "text",
+      "x": 615,
+      "y": 120,
+      "fontSize": 24,
+      "fontFamily": 3,
+      "text": "FILING\nCABINET",
+      "textAlign": "center",
+      "id": "filing-header"
+    },
+    {
+      "type": "text",
+      "x": 620,
+      "y": 200,
+      "fontSize": 16,
+      "fontFamily": 2,
+      "text": "📁 People\n📁 Projects\n📁 Ideas\n📁 Tasks",
+      "textAlign": "left",
+      "id": "filing-folders"
+    },
+    {
+      "type": "text",
+      "x": 615,
+      "y": 330,
+      "fontSize": 14,
+      "fontFamily": 2,
+      "text": "(You rarely\nopen this—AI\nhandles it)",
+      "textAlign": "center",
+      "strokeColor": "#868e96",
+      "id": "filing-note"
+    },
+    {
+      "type": "arrow",
+      "x": 300,
+      "y": 200,
+      "points": [[0, 0], [50, 0]],
+      "strokeWidth": 4,
+      "roughness": 1,
+      "strokeColor": "#52b788",
+      "id": "arrow-you-ai"
+    },
+    {
+      "type": "text",
+      "x": 305,
+      "y": 165,
+      "fontSize": 14,
+      "fontFamily": 2,
+      "text": "Thoughts\n(5 sec)",
+      "textAlign": "center",
+      "id": "arrow1-label"
+    },
+    {
+      "type": "arrow",
+      "x": 300,
+      "y": 350,
+      "points": [[0, 0], [-50, 0]],
+      "strokeWidth": 4,
+      "roughness": 1,
+      "strokeColor": "#0d6efd",
+      "strokeStyle": "dashed",
+      "id": "arrow-ai-you"
+    },
+    {
+      "type": "text",
+      "x": 235,
+      "y": 360,
+      "fontSize": 14,
+      "fontFamily": 2,
+      "text": "Briefings\n(2 min)",
+      "textAlign": "center",
+      "id": "arrow2-label"
+    },
+    {
+      "type": "arrow",
+      "x": 550,
+      "y": 250,
+      "points": [[0, 0], [50, 0]],
+      "strokeWidth": 4,
+      "roughness": 1,
+      "strokeColor": "#0d6efd",
+      "id": "arrow-ai-filing"
+    },
+    {
+      "type": "text",
+      "x": 555,
+      "y": 220,
+      "fontSize": 14,
+      "fontFamily": 2,
+      "text": "Classified\nentries",
+      "textAlign": "center",
+      "id": "arrow3-label"
+    },
+    {
+      "type": "text",
+      "x": 100,
+      "y": 30,
+      "fontSize": 20,
+      "fontFamily": 3,
+      "text": "THE DIVISION OF LABOR",
+      "textAlign": "left",
+      "id": "title"
+    },
+    {
+      "type": "text",
+      "x": 100,
+      "y": 540,
+      "fontSize": 16,
+      "fontFamily": 2,
+      "text": "KEY INSIGHT: AI sits between you and your filing cabinet.\nYou never touch the filing directly. AI organizes. You just think and act.",
+      "textAlign": "left",
+      "id": "insight"
+    },
+    {
+      "type": "rectangle",
+      "x": 90,
+      "y": 615,
+      "width": 720,
+      "height": 100,
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "backgroundColor": "#fff3cd",
+      "strokeColor": "#ffc107",
+      "id": "comparison-box"
+    },
+    {
+      "type": "text",
+      "x": 110,
+      "y": 630,
+      "fontSize": 16,
+      "fontFamily": 3,
+      "text": "OLD WAY: You capture → You organize → You file → You forget to review",
+      "textAlign": "left",
+      "strokeColor": "#dc3545",
+      "id": "old-way"
+    },
+    {
+      "type": "text",
+      "x": 110,
+      "y": 670,
+      "fontSize": 16,
+      "fontFamily": 3,
+      "text": "NEW WAY: You capture → AI organizes → AI files → AI reminds you daily",
+      "textAlign": "left",
+      "strokeColor": "#198754",
+      "id": "new-way"
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#ffffff"
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "type": "ellipse",
+      "x": 100,
+      "y": 50,
+      "width": 150,
+      "height": 150,
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 2,
+      "backgroundColor": "#a8dadc",
+      "strokeColor": "#1d3557",
+      "id": "your-brain"
+    },
+    {
+      "type": "text",
+      "x": 140,
+      "y": 110,
+      "fontSize": 24,
+      "fontFamily": 3,
+      "text": "YOUR\nBRAIN",
+      "textAlign": "center",
+      "id": "brain-text"
+    },
+    {
+      "type": "arrow",
+      "x": 250,
+      "y": 125,
+      "points": [[0, 0], [100, 0]],
+      "strokeWidth": 4,
+      "roughness": 1,
+      "strokeColor": "#e63946",
+      "id": "arrow1"
+    },
+    {
+      "type": "text",
+      "x": 265,
+      "y": 90,
+      "fontSize": 16,
+      "fontFamily": 2,
+      "text": "\"Sarah moving to\nManchester, help\nfind vet\"",
+      "textAlign": "center",
+      "id": "thought-example"
+    },
+    {
+      "type": "rectangle",
+      "x": 370,
+      "y": 75,
+      "width": 180,
+      "height": 100,
+      "fillStyle": "hachure",
+      "strokeWidth": 3,
+      "roughness": 2,
+      "backgroundColor": "#f1faee",
+      "strokeColor": "#457b9d",
+      "id": "drop-box"
+    },
+    {
+      "type": "text",
+      "x": 400,
+      "y": 105,
+      "fontSize": 20,
+      "fontFamily": 3,
+      "text": "DROP BOX\n(5 seconds)",
+      "textAlign": "center",
+      "id": "dropbox-text"
+    },
+    {
+      "type": "arrow",
+      "x": 460,
+      "y": 175,
+      "points": [[0, 0], [0, 80]],
+      "strokeWidth": 4,
+      "roughness": 1,
+      "strokeColor": "#e63946",
+      "id": "arrow2"
+    },
+    {
+      "type": "text",
+      "x": 475,
+      "y": 200,
+      "fontSize": 14,
+      "fontFamily": 2,
+      "text": "You\nstop\nhere",
+      "textAlign": "left",
+      "id": "you-stop"
+    },
+    {
+      "type": "rectangle",
+      "x": 300,
+      "y": 275,
+      "width": 320,
+      "height": 120,
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 2,
+      "backgroundColor": "#e9ecef",
+      "strokeColor": "#495057",
+      "id": "ai-zone"
+    },
+    {
+      "type": "text",
+      "x": 380,
+      "y": 295,
+      "fontSize": 18,
+      "fontFamily": 3,
+      "text": "AI READS & CLASSIFIES",
+      "textAlign": "center",
+      "id": "ai-zone-text"
+    },
+    {
+      "type": "text",
+      "x": 320,
+      "y": 330,
+      "fontSize": 14,
+      "fontFamily": 2,
+      "text": "\"This is about PEOPLE (Sarah)\nwith a TASK (find vet)\"\n\nConfidence: High",
+      "textAlign": "left",
+      "id": "ai-analysis"
+    },
+    {
+      "type": "arrow",
+      "x": 460,
+      "y": 395,
+      "points": [[0, 0], [0, 50]],
+      "strokeWidth": 4,
+      "roughness": 1,
+      "strokeColor": "#e63946",
+      "id": "arrow3"
+    },
+    {
+      "type": "rectangle",
+      "x": 150,
+      "y": 465,
+      "width": 140,
+      "height": 80,
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "backgroundColor": "#ffb4a2",
+      "strokeColor": "#d84315",
+      "id": "people-file"
+    },
+    {
+      "type": "text",
+      "x": 180,
+      "y": 490,
+      "fontSize": 18,
+      "fontFamily": 3,
+      "text": "PEOPLE\n(Sarah)",
+      "textAlign": "center",
+      "id": "people-text"
+    },
+    {
+      "type": "rectangle",
+      "x": 310,
+      "y": 465,
+      "width": 140,
+      "height": 80,
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "backgroundColor": "#cfe2f3",
+      "strokeColor": "#0277bd",
+      "id": "projects-file"
+    },
+    {
+      "type": "text",
+      "x": 335,
+      "y": 490,
+      "fontSize": 18,
+      "fontFamily": 3,
+      "text": "PROJECTS",
+      "textAlign": "center",
+      "id": "projects-text"
+    },
+    {
+      "type": "rectangle",
+      "x": 470,
+      "y": 465,
+      "width": 140,
+      "height": 80,
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "backgroundColor": "#fff2cc",
+      "strokeColor": "#f9a825",
+      "id": "ideas-file"
+    },
+    {
+      "type": "text",
+      "x": 510,
+      "y": 490,
+      "fontSize": 18,
+      "fontFamily": 3,
+      "text": "IDEAS",
+      "textAlign": "center",
+      "id": "ideas-text"
+    },
+    {
+      "type": "rectangle",
+      "x": 630,
+      "y": 465,
+      "width": 140,
+      "height": 80,
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "backgroundColor": "#c3fae8",
+      "strokeColor": "#0ca678",
+      "id": "tasks-file"
+    },
+    {
+      "type": "text",
+      "x": 670,
+      "y": 490,
+      "fontSize": 18,
+      "fontFamily": 3,
+      "text": "TASKS",
+      "textAlign": "center",
+      "id": "tasks-text"
+    },
+    {
+      "type": "arrow",
+      "x": 380,
+      "y": 425,
+      "points": [[0, 0], [-150, 50]],
+      "strokeWidth": 3,
+      "roughness": 1,
+      "strokeColor": "#457b9d",
+      "strokeStyle": "dashed",
+      "id": "arrow-people"
+    },
+    {
+      "type": "arrow",
+      "x": 460,
+      "y": 445,
+      "points": [[0, 0], [-70, 25]],
+      "strokeWidth": 3,
+      "roughness": 1,
+      "strokeColor": "#457b9d",
+      "strokeStyle": "dashed",
+      "id": "arrow-projects"
+    },
+    {
+      "type": "arrow",
+      "x": 520,
+      "y": 445,
+      "points": [[0, 0], [20, 25]],
+      "strokeWidth": 3,
+      "roughness": 1,
+      "strokeColor": "#457b9d",
+      "strokeStyle": "dashed",
+      "id": "arrow-ideas"
+    },
+    {
+      "type": "arrow",
+      "x": 540,
+      "y": 425,
+      "points": [[0, 0], [140, 50]],
+      "strokeWidth": 3,
+      "roughness": 1,
+      "strokeColor": "#457b9d",
+      "strokeStyle": "dashed",
+      "id": "arrow-tasks"
+    },
+    {
+      "type": "rectangle",
+      "x": 300,
+      "y": 575,
+      "width": 320,
+      "height": 70,
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "backgroundColor": "#f8f9fa",
+      "strokeColor": "#868e96",
+      "id": "storage"
+    },
+    {
+      "type": "text",
+      "x": 330,
+      "y": 595,
+      "fontSize": 16,
+      "fontFamily": 3,
+      "text": "FILING CABINET\n(Google Docs / Notion / Apple Notes)",
+      "textAlign": "center",
+      "id": "storage-text"
+    },
+    {
+      "type": "arrow",
+      "x": 220,
+      "y": 545,
+      "points": [[0, 0], [150, 40]],
+      "strokeWidth": 2,
+      "roughness": 1,
+      "strokeColor": "#868e96",
+      "strokeStyle": "dotted",
+      "id": "storage-arrow1"
+    },
+    {
+      "type": "arrow",
+      "x": 380,
+      "y": 545,
+      "points": [[0, 0], [60, 35]],
+      "strokeWidth": 2,
+      "roughness": 1,
+      "strokeColor": "#868e96",
+      "strokeStyle": "dotted",
+      "id": "storage-arrow2"
+    },
+    {
+      "type": "arrow",
+      "x": 540,
+      "y": 545,
+      "points": [[0, 0], [0, 35]],
+      "strokeWidth": 2,
+      "roughness": 1,
+      "strokeColor": "#868e96",
+      "strokeStyle": "dotted",
+      "id": "storage-arrow3"
+    },
+    {
+      "type": "arrow",
+      "x": 700,
+      "y": 545,
+      "points": [[0, 0], [-140, 40]],
+      "strokeWidth": 2,
+      "roughness": 1,
+      "strokeColor": "#868e96",
+      "strokeStyle": "dotted",
+      "id": "storage-arrow4"
+    },
+    {
+      "type": "text",
+      "x": 50,
+      "y": 670,
+      "fontSize": 14,
+      "fontFamily": 2,
+      "text": "YOU: Think → Capture (5 sec) → Done\nAI: Everything else (read, classify, file, log)",
+      "textAlign": "left",
+      "id": "footer"
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#ffffff"
+  }
+}

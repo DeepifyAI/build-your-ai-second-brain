@@ -1,0 +1,32 @@
+graph TD
+    Brain[💭 YOUR BRAIN] --> Capture[Drop Box]
+    Capture --> Sort{AI Sorter}
+    
+    Sort --> P[PEOPLE]
+    Sort --> PR[PROJECTS]
+    Sort --> I[IDEAS]
+    Sort --> T[TASKS]
+    
+    P --> File[Filing Cabinet]
+    PR --> File
+    I --> File
+    T --> File
+    
+    File -.-> Brief[☀️ Morning Brief]
+    File -.-> Review[📆 Weekly Review]
+    
+    Brief --> Action[You Act]
+    Review --> Action
+    Action -.-> Brain
+    
+    style Brain fill:#c3fae8
+    style Capture fill:#fff3bf
+    style Sort fill:#d0ebff
+    style P fill:#ffe3e3
+    style PR fill:#d0ebff
+    style I fill:#fff3bf
+    style T fill:#c3fae8
+    style File fill:#f0e1ff
+    style Brief fill:#ffe1e1
+    style Review fill:#ffe1e1
+    style Action fill:#c3fae8
